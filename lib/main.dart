@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MainApp());
+  runApp(MainApp());
 }
 
 class MainApp extends StatelessWidget {
@@ -9,8 +9,24 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(body: Center(child: Text('fahhhha!'))),
+    return MaterialApp(
+      home: Scaffold(
+        body: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Text('fahhhha!', style: TextStyle(fontSize: 45)),
+              TextButton(
+                
+                onPressed: () {
+                  print("gry");
+                },
+                child: Text('Press me 👻'),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
